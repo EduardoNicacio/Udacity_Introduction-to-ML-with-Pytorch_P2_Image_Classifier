@@ -1,5 +1,10 @@
 # CIFAR-10 Image Classifier
 
+```md
+# Author: Eduardo Nicacio
+# Date: Dec. 13th, 2026
+```
+
 > A PyTorch convolutional neural network that classifies CIFAR-10 images at **84.92% test accuracy** — built to answer one question for a self-driving car startup: *build an image classifier in-house, or buy one from Detectocorp?*
 
 **Verdict: build.** Our in-house model beats Detectocorp's claimed 70% by nearly 15 points, and it was trained in ~12 minutes on a single laptop GPU with only **1.15M parameters**.
