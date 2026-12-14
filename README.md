@@ -98,8 +98,7 @@ net.eval()
 ├── docs/
 │   ├── 1. Project Overview.md                # business scenario
 │   ├── 2. Working Locally.md                 # environment setup
-│   ├── 3. Rubric.md                          # grading criteria
-│   └── 4. Candidate Notes.md                 # engineering write-up
+│   └── 3. Rubric.md                          # grading criteria
 └── LICENSE.md                                # MIT
 ```
 
@@ -107,7 +106,7 @@ net.eval()
 
 ## Recommendation (tl;dr)
 
-Building in-house is the right call: we already outscore the vendor on their own benchmark, we own every weight (retrainable on proprietary dashcam data via transfer learning), and the compute cost is negligible. The full analysis is in the notebook's **Make a Recommendation** section; the engineering rationale is in [`docs/4. Candidate Notes.md`](docs/4.%20Candidate%20Notes.md).
+Building in-house is the right call: we already outscore the vendor on their own benchmark, we own every weight (retrainable on proprietary dashcam data via transfer learning), and the compute cost is negligible. The full analysis is in the notebook's **Make a Recommendation** section.
 
 ---
 
